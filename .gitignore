@@ -31,4 +31,4 @@ coverage.out
 venv/
 env/
 
-chatgpt
+/chatgpt
